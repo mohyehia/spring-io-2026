@@ -1,0 +1,6 @@
+### GET dogs
+GET localhost:8081/dogs
+X-API-Version: 1.0
+
+### get cat facts
+GET localhost:8081/cat-facts

@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: bootiful-spring-boot-4
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mydatabase
+    username: myuser
+    password: secret
+  mvc:
+    apiversion:
+      use:
+        header: X-Api-Version
+      default: 1.0
+server:
+  port: 8081
